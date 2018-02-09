@@ -3,7 +3,7 @@
 
 
 
->[danger] # ghttp.Client
+# ghttp.Client
 
 gf提供了强大易用的HTTP客户端，由ghttp提供支持(ghttp包统一封装了HTTP客户端及服务端功能)，我们先来看一下HTTP客户端的方法有哪些：
 ```go
@@ -38,7 +38,7 @@ func Trace(url, data string) (*ClientResponse, error)
 ```
 函数说明与Client对象的方法说明一致，因此比较常见的情况是直接使用ghttp对应的HTTP包方法来实现HTTP客户端请求，而不用创建一个Client对象来处理。不过，当需要自定义请求的一些细节(例如超时时间、Cookie、Header等)时，就得依靠自定义的Client对象来处理了(需要New一个ghttp.Client对象来控制)。
 
->[danger] # ghttp.ClientResponse
+# ghttp.ClientResponse
 
 与ghttp.Client对应的是ghttp.ClientResponse，表示HTTP对应请求的返回结果对象，该对象继承于http.Response，可以使用http.Response的所有方法。在此基础之上增加了以下两个方法：
 ```go
@@ -49,7 +49,7 @@ func (r *ClientResponse) ReadAll() []byte
 
 这里也要提醒的是，**ghttp.ClientResponse是需要手动调用Close方法关闭的**！
 
->[danger] # 使用示例
+# 使用示例
 
 No code you say JB！
 我们来看几个HTTP客户端请求的例子：
@@ -100,7 +100,7 @@ No code you say JB！
     ```
     
 
->[danger] # 文件上传
+# 文件上传
     
 gf的HTTP客户端封装并简化了文件上传功能，废话不多说，直接上例子：
 

@@ -2,7 +2,7 @@
 [TOC]
 
 
->[danger] # 方法列表
+# 方法列表
 
 我们先来看看Cookie对象有哪些方法：
 
@@ -20,7 +20,7 @@ func (c *Cookie) SetSessionId(sessionid string)
 
 此外，Cookie中封装了两个SessionId相关的方法，Cookie.SessionId()用于获取当前请求的SessionId，每个请求的SessionId都是唯一的，并且伴随整个请求流程。Cookie.SetSessionId(session string)用于自定义设置当前的SessionId，可以实现自定义的Session控制，以及Session跨域支持(特别是多服务器集群环境下)。
 
->[danger] # 使用示例
+# 使用示例
 
 https://gitee.com/johng/gf/blob/master/geg/frame/mvc/controller/demo/cookie.go
 

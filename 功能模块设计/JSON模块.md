@@ -1,4 +1,4 @@
->[danger] # gjson
+# gjson
 
 常用方法列表如下：
 ```go
